@@ -83,6 +83,7 @@ A curated directory of practical open-source software, browser-based pre-slicer 
 - [Spoolman](https://github.com/Donkie/Spoolman) - Self-hosted filament spool inventory tracker that integrates with Klipper and OctoPrint.
 - [Ellis' Print Tuning Guide](https://github.com/AndrewEllis93/Print-Tuning-Guide) - Community reference guide for first-layer squish, extrusion multiplier, and pressure advance tuning.
 - [Teaching Tech 3D Printer Calibration](https://github.com/teachingtechYT/teachingtechYT.github.io) - Interactive browser G-code generators for flow, retraction, and temperature towers.
+- [FilamentQuote](https://filamentquote.com/3d-printer-flow-rate-calculator) - Calculates volumetric flow, print speed limits and a single-wall extrusion adjustment in the browser.
 - [Gridfinity Generator](https://github.com/kennetek/gridfinity-rebuilt-openscad) - Open-source parametric OpenSCAD scripts for modular Gridfinity storage bins and baseplates.
 
 ---
